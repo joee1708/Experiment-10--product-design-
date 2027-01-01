@@ -36,7 +36,8 @@ To design the given electrical product in 3d environment
 15. Verify the completed electrical harness assembly and save the design.
 
 # Output
-<img width="1600" height="849" alt="image" src="https://github.com/user-attachments/assets/8992bd63-6e2d-4936-b6b3-7fbe239803ab" />
+<img width="1675" height="939" alt="image" src="https://github.com/user-attachments/assets/dc08e536-8d9d-42ce-989e-655a430687ff" />
+
 
 # Result
 Thus, the Electrical Geometry with Instantiated Protective Covering was successfully created in CATIA 3DEXPERIENCE by assembling the equipment, connectors and support, creating the electrical branch geometry and applying protective covering to the wiring harness according to the given engineering drawing.
